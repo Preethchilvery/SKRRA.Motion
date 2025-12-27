@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Talent | Humanizing Recruitment</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Cormorant Garamond', 'serif'],
+            },
+            colors: {
+              warm: {
+                100: '#FDF6F3',
+                200: '#F8E6DF',
+                300: '#F2D3C8',
+                400: '#EABFB0',
+                500: '#E2AB99', // Base peach
+                600: '#D69482', // Shadow tone
+                700: '#C07B6A',
+                800: '#A96354',
+                900: '#7D4539',
+              }
+            },
+            animation: {
+              'fade-in-down': 'fadeInDown 1s ease-out forwards',
+              'fade-in-slow': 'fadeIn 2s ease-out forwards',
+              'shimmer': 'shimmer 8s infinite alternate',
+            },
+            keyframes: {
+              fadeInDown: {
+                '0%': { opacity: '0', transform: 'translateY(-20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              shimmer: {
+                '0%': { transform: 'translateX(0) translateY(0) rotate(0deg)' },
+                '100%': { transform: 'translateX(20px) translateY(10px) rotate(2deg)' }
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+        /* Custom blur utilities if needed */
+        .glass-panel {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-warm-500 text-warm-900 overflow-hidden antialiased selection:bg-warm-800 selection:text-white">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
